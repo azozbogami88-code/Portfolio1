@@ -1,0 +1,1974 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Copywriter — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Tajawal:wght@300;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #eef3fa;
+  --ink-deep: #ffffff;
+  --paper: #1e3354;
+  --paper-dim: #28415f;
+  --paper-mist: #324d6e;
+  --blue-deep: #c8d8e8;
+  --blue-mid: #a3c0dc;
+  --blue-bright: #7ea4ca;
+  --blue-soft: #5d83ae;
+  --blue-mist: #2a4263;
+  --accent: #a3c0dc;
+  --line: rgba(200, 216, 232, 0.20);
+  --line-soft: rgba(200, 216, 232, 0.12);
+  --serif: 'Fraunces', 'Tajawal', serif;
+  --sans-ar: 'IBM Plex Sans Arabic', 'Tajawal', sans-serif;
+  --display-ar: 'Tajawal', sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--paper);
+  background-image:
+    radial-gradient(ellipse at top right, var(--paper-mist) 0%, transparent 50%),
+    radial-gradient(ellipse at bottom left, var(--paper-dim) 0%, transparent 60%);
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: var(--sans-ar);
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Global breathing room for italic em elements — padding prevents Arabic italic clipping */
+em {
+  padding-inline: 0.2em;
+  padding-block: 0.05em;
+  margin-inline: 0.1em;
+  line-height: inherit;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1000;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* === NAVIGATION (logo only, no links) === */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 24px 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(30, 51, 84, 0.7);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.logo {
+  font-family: var(--display-ar);
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.logo-accent {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  background: linear-gradient(135deg, var(--blue-mid), var(--blue-bright));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-right: 4px;
+}
+
+/* === HERO === */
+.hero {
+  min-height: 100vh;
+  padding: 140px 48px 80px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.hero-meta {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  opacity: 0.55;
+  margin-bottom: 60px;
+  color: var(--blue-deep);
+}
+
+.hero-title {
+  font-family: var(--display-ar);
+  font-weight: 900;
+  font-size: clamp(56px, 9vw, 140px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 40px;
+  color: var(--ink);
+}
+
+.hero-title .accent {
+  background: linear-gradient(135deg, var(--blue-mid), var(--blue-bright));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-style: italic;
+  font-family: var(--serif);
+  font-weight: 500;
+  padding-inline: 0.25em;
+}
+
+.hero-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: end;
+  padding-top: 60px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.hero-intro-ar {
+  font-family: var(--sans-ar);
+  font-size: 19px;
+  line-height: 1.8;
+  font-weight: 400;
+  max-width: 580px;
+  color: var(--ink);
+}
+
+.hero-intro-ar .highlight {
+  background: linear-gradient(135deg, var(--blue-deep), var(--blue-mid));
+  color: var(--paper);
+  padding: 1px 8px;
+  border-radius: 2px;
+}
+
+.hero-intro-en {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 400;
+  opacity: 0.75;
+  max-width: 480px;
+  text-align: left;
+  direction: ltr;
+  color: var(--blue-soft);
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 30px;
+  left: 48px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  opacity: 0.6;
+  color: var(--blue-deep);
+}
+
+.scroll-cue::before {
+  content: '';
+  width: 40px;
+  height: 1px;
+  background: currentColor;
+  animation: stretchLine 2s ease-in-out infinite;
+}
+
+@keyframes stretchLine {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(1.5); }
+}
+
+/* === SECTIONS === */
+.section {
+  padding: 120px 48px;
+  border-bottom: 1px solid var(--line-soft);
+  position: relative;
+}
+
+.section-header {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 40px;
+  margin-bottom: 80px;
+  align-items: start;
+}
+
+.section-num {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  opacity: 0.5;
+  padding-top: 14px;
+  color: var(--blue-deep);
+}
+
+.section-title-block {
+  border-top: 2px solid var(--ink);
+  padding-top: 14px;
+}
+
+.section-tag {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  opacity: 0.6;
+  margin-bottom: 20px;
+  color: var(--blue-deep);
+}
+
+.section-title {
+  font-family: var(--display-ar);
+  font-size: clamp(40px, 5.5vw, 72px);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  max-width: 900px;
+  color: var(--ink);
+}
+
+.section-title em {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-style: italic;
+  background: linear-gradient(135deg, var(--blue-mid), var(--blue-bright));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding-inline: 0.2em;
+}
+
+/* === ABOUT === */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  margin-top: 40px;
+}
+
+.about-text {
+  font-size: 18px;
+  line-height: 1.85;
+  color: var(--ink);
+}
+
+.about-text p { margin-bottom: 24px; }
+
+.about-text .lead {
+  font-family: var(--display-ar);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 32px;
+  letter-spacing: -0.01em;
+}
+
+.about-text em {
+  font-family: var(--serif);
+  font-style: italic;
+  background: linear-gradient(135deg, var(--blue-mid), var(--blue-bright));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 500;
+}
+
+.about-services {
+  background: linear-gradient(160deg, var(--paper-dim) 0%, var(--paper-mist) 100%);
+  color: var(--ink);
+  padding: 48px 40px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+}
+
+.about-services::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, var(--blue-bright) 0%, transparent 70%);
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.about-services h3 {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  opacity: 0.7;
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.service-list {
+  list-style: none;
+  position: relative;
+}
+
+.service-list li {
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(44, 74, 115, 0.15);
+  font-family: var(--display-ar);
+  font-size: 22px;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: padding 0.3s ease, color 0.3s ease;
+}
+
+.service-list li:hover {
+  padding-right: 12px;
+  color: var(--blue-bright);
+}
+
+.service-list li:last-child { border: none; }
+
+.service-list .num {
+  font-family: var(--mono);
+  font-size: 11px;
+  opacity: 0.5;
+  font-weight: 400;
+}
+
+/* === WORK CAROUSEL === */
+.work-carousel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0 40px;
+  margin-top: 40px;
+  /* Gradient masks on edges so cards fade in/out smoothly */
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, black 6%, black 94%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, black 6%, black 94%, transparent 100%);
+}
+
+.work-track {
+  display: flex;
+  flex-direction: row-reverse; /* RTL-friendly: first item on right */
+  gap: 28px;
+  width: max-content;
+  animation: workScroll 80s linear infinite;
+  will-change: transform;
+}
+
+.work-carousel:hover .work-track,
+.work-track:hover {
+  animation-play-state: paused;
+}
+
+/* Cards travel right → left visually.
+   Using row-reverse, the natural starting point puts the first card on the right.
+   We translate the track in positive X direction (which moves it left in RTL context).
+   When we reach 50% of width, the duplicated set sits exactly where the first started. */
+@keyframes workScroll {
+  0%   { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(50%, 0, 0); }
+}
+
+.work-card {
+  flex: 0 0 420px;
+  min-height: 520px;
+  max-height: 600px;
+  background: linear-gradient(160deg, rgba(200, 216, 232, 0.05) 0%, rgba(200, 216, 232, 0.10) 100%);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.work-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 3px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--blue-mid), var(--blue-bright));
+  opacity: 0.7;
+}
+
+.work-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--blue-soft);
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.4);
+}
+
+.work-card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.work-tag {
+  display: inline-block;
+  width: fit-content;
+  padding: 4px 12px;
+  background: var(--paper-mist);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  border: 1px solid var(--line);
+}
+
+.work-tag.alt {
+  background: transparent;
+  color: var(--blue-soft);
+  border: 1px solid var(--blue-soft);
+}
+
+.work-tag.accent {
+  background: linear-gradient(135deg, var(--blue-mid), var(--blue-bright));
+  color: var(--paper);
+  border: none;
+}
+
+.work-brand {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  opacity: 0.65;
+  text-transform: uppercase;
+  color: var(--blue-deep);
+}
+
+.work-card h3 {
+  font-family: var(--display-ar);
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+  color: var(--ink);
+}
+
+.work-card h3 em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  background: linear-gradient(135deg, var(--blue-mid), var(--blue-bright));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.work-script {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--ink);
+  white-space: pre-wrap;
+  font-family: var(--sans-ar);
+  flex: 1;
+  overflow-y: auto;
+  padding-left: 8px;
+  /* Custom scrollbar */
+  scrollbar-width: thin;
+  scrollbar-color: var(--blue-soft) transparent;
+}
+
+.work-script::-webkit-scrollbar {
+  width: 4px;
+}
+
+.work-script::-webkit-scrollbar-thumb {
+  background: var(--blue-soft);
+  border-radius: 4px;
+}
+
+.work-script .stage {
+  display: block;
+  font-family: var(--mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  opacity: 0.65;
+  margin: 12px 0 6px;
+  padding-right: 10px;
+  border-right: 2px solid var(--blue-bright);
+  color: var(--blue-deep);
+}
+
+.work-script .punch {
+  font-family: var(--display-ar);
+  font-weight: 700;
+  font-size: 16px;
+  display: block;
+  margin: 10px 0;
+  color: var(--blue-deep);
+}
+
+/* Hint at top of carousel — subtle */
+.carousel-hint {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--blue-soft);
+  opacity: 0.7;
+  text-align: center;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.carousel-hint::before,
+.carousel-hint::after {
+  content: '';
+  width: 30px;
+  height: 1px;
+  background: var(--blue-soft);
+  opacity: 0.5;
+}
+
+/* === DESCRIPTIONS === */
+.intro-paragraph {
+  font-family: var(--display-ar);
+  font-size: 22px;
+  font-weight: 500;
+  max-width: 700px;
+  margin-bottom: 60px;
+  line-height: 1.6;
+  opacity: 0.85;
+  color: var(--ink);
+}
+
+.desc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.desc-card {
+  background: var(--paper-dim);
+  border: 1px solid var(--line);
+  padding: 40px;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.desc-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--blue-mid), var(--blue-bright));
+}
+
+.desc-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px -20px rgba(13, 58, 115, 0.25);
+}
+
+.desc-name {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--blue-bright);
+  margin-bottom: 8px;
+}
+
+.desc-tagline {
+  font-family: var(--display-ar);
+  font-weight: 900;
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+  color: var(--ink);
+}
+
+.desc-tagline em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  background: linear-gradient(135deg, var(--blue-mid), var(--blue-bright));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.desc-tagline-en {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 14px;
+  color: var(--blue-deep);
+  opacity: 0.7;
+  margin-bottom: 24px;
+  direction: ltr;
+  text-align: right;
+}
+
+.desc-body {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--ink);
+  border-top: 1px solid var(--line-soft);
+  padding-top: 20px;
+}
+
+.desc-body strong {
+  font-weight: 700;
+  color: var(--blue-deep);
+}
+
+.desc-meta {
+  display: inline-block;
+  margin-top: 20px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  background: var(--blue-mist);
+  color: var(--blue-deep);
+  border-radius: 2px;
+}
+
+/* === SLOGANS === */
+.slogans-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+}
+
+.slogan-card {
+  padding: 48px 36px;
+  border-bottom: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+  position: relative;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: background 0.4s ease, color 0.4s ease;
+  overflow: hidden;
+  background: var(--paper-dim);
+}
+
+.slogan-card:hover {
+  background: linear-gradient(160deg, rgba(184, 204, 224, 0.06), rgba(184, 204, 224, 0.12));
+  border-color: var(--blue-soft);
+}
+
+.slogan-card:hover .slogan-num {
+  color: var(--blue-bright);
+}
+
+.slogan-num {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  opacity: 0.5;
+  color: var(--blue-deep);
+  transition: color 0.3s ease;
+}
+
+.slogan-text {
+  font-family: var(--display-ar);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin: 24px 0;
+}
+
+.slogan-text em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  background: linear-gradient(135deg, var(--blue-mid), var(--blue-bright));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.slogan-meta {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.55;
+}
+
+/* === CONCEPT === */
+.concept-piece {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 56px 56px 56px 56px;
+  position: relative;
+  background: linear-gradient(160deg, rgba(184, 204, 224, 0.06) 0%, rgba(184, 204, 224, 0.10) 100%);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.4);
+}
+
+.concept-piece::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--blue-mid), var(--blue-bright));
+  border-radius: 6px 0 0 6px;
+}
+
+.concept-quote-mark {
+  font-family: var(--serif);
+  font-size: 200px;
+  font-style: italic;
+  line-height: 0.5;
+  background: linear-gradient(135deg, var(--blue-mid), var(--blue-bright));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  opacity: 0.18;
+  position: absolute;
+  top: 40px;
+  right: 20px;
+  pointer-events: none;
+}
+
+.concept-title {
+  font-family: var(--display-ar);
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 40px;
+  letter-spacing: -0.02em;
+  position: relative;
+  z-index: 1;
+  color: var(--ink);
+}
+
+.concept-body {
+  font-family: var(--sans-ar);
+  font-size: 19px;
+  line-height: 2;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.concept-body p { margin-bottom: 24px; }
+
+.concept-body em {
+  font-family: var(--serif);
+  font-style: italic;
+  background: linear-gradient(135deg, var(--blue-mid), var(--blue-bright));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 500;
+}
+
+.concept-fragments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 32px 0;
+}
+
+.concept-fragments span {
+  font-family: var(--display-ar);
+  font-weight: 700;
+  font-size: 18px;
+  padding: 8px 18px;
+  border: 1px solid var(--blue-soft);
+  border-radius: 100px;
+  color: var(--ink);
+  background: rgba(184, 204, 224, 0.08);
+}
+
+/* === CONTACT === */
+.contact {
+  background: linear-gradient(160deg, var(--paper) 0%, var(--paper-dim) 70%, var(--paper-mist) 100%);
+  color: var(--ink);
+  padding: 120px 48px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact::before {
+  content: '';
+  position: absolute;
+  top: 30%;
+  right: -10%;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, var(--blue-bright) 0%, transparent 60%);
+  opacity: 0.3;
+  transform: translateY(-50%);
+  pointer-events: none;
+  filter: blur(40px);
+}
+
+.contact::after {
+  content: '';
+  position: absolute;
+  bottom: -20%;
+  left: -10%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, var(--blue-soft) 0%, transparent 60%);
+  opacity: 0.2;
+  pointer-events: none;
+  filter: blur(40px);
+}
+
+.contact-tag {
+  font-family: var(--display-ar);
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-transform: none;
+  opacity: 1;
+  margin-bottom: 40px;
+  position: relative;
+  color: var(--ink);
+}
+
+.contact-tag em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  background: linear-gradient(135deg, var(--blue-mid), var(--blue-bright));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.contact h2 {
+  font-family: var(--display-ar);
+  font-size: clamp(48px, 7vw, 96px);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 48px;
+  position: relative;
+}
+
+.contact h2 em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  background: linear-gradient(135deg, var(--blue-bright), var(--blue-soft));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding-inline: 0.25em;
+}
+
+.contact-line {
+  font-family: var(--display-ar);
+  font-size: 22px;
+  font-weight: 500;
+  max-width: 600px;
+  margin: 0 auto 48px;
+  opacity: 0.85;
+  line-height: 1.6;
+  position: relative;
+}
+
+.contact-channels {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.channel {
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 16px 28px;
+  border: 1px solid var(--blue-soft);
+  color: var(--ink);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+  background: rgba(184, 204, 224, 0.05);
+}
+
+.channel:hover {
+  background: var(--blue-mid);
+  border-color: var(--blue-mid);
+  color: var(--paper);
+  transform: translateY(-2px);
+}
+
+footer {
+  padding: 32px 48px;
+  background: var(--ink-deep);
+  color: var(--paper);
+  border-top: 1px solid rgba(247, 250, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.55;
+}
+
+/* === MARQUEE === */
+.marquee {
+  overflow: hidden;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+  padding: 24px 0;
+  background: linear-gradient(90deg, var(--paper-dim), var(--paper-mist), var(--paper-dim));
+}
+
+.marquee-track {
+  display: flex;
+  gap: 60px;
+  white-space: nowrap;
+  animation: scroll 40s linear infinite;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--blue-soft);
+}
+
+.marquee-track span {
+  display: inline-flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.marquee-track .dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--blue-bright);
+  border-radius: 50%;
+}
+
+@keyframes scroll {
+  to { transform: translateX(100%); }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+  nav { padding: 20px 24px; }
+  .hero { padding: 110px 24px 60px; }
+  .hero-bottom { grid-template-columns: 1fr; gap: 40px; }
+  .section { padding: 80px 24px; }
+  .section-header { grid-template-columns: 1fr; gap: 16px; }
+  .about-grid { grid-template-columns: 1fr; gap: 48px; }
+  .work-card { flex: 0 0 320px; min-height: 480px; padding: 24px 20px; }
+  .work-card h3 { font-size: 22px; }
+  .work-script { font-size: 13px; }
+  .slogans-grid, .desc-grid { grid-template-columns: 1fr; }
+  .slogan-card { padding: 36px 24px; min-height: auto; }
+  .desc-card { padding: 32px 24px; }
+  .scroll-cue { display: none; }
+  .contact { padding: 80px 24px; }
+  .concept-quote-mark { font-size: 120px; right: -10px; }
+  footer { flex-direction: column; gap: 12px; padding: 24px; text-align: center; }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">عبدالعزيز عبدالرحمن <span class="logo-accent">الموركي</span></div>
+</nav>
+
+<!-- === HERO === -->
+<section class="hero">
+  <div class="hero-meta">
+    <span>Portfolio / 2026</span>
+    <span>Copywriter — Riyadh, KSA</span>
+  </div>
+
+  <h1 class="hero-title">
+    كلمات تُكتب<br>
+    <span class="accent">بهدوء</span><br>
+    وتُقرأ <span class="accent">بشغف</span>.
+  </h1>
+
+  <div class="hero-bottom">
+    <div class="hero-intro-ar">
+      كاتب محتوى بـ<span class="highlight">لمسة مبدعة</span>. أكتب اللي يوقفك، يخليك تعيد القراءة، وتطلب اللي بعده. من اسم البراند، لكابشن، لحملة كاملة — الكلمة عندي لمسة إبداع، مو مجرد أحرف.
+    </div>
+    <div class="hero-intro-en">
+      A copywriter with a different pulse. I write the kind of lines that make you stop, re-read, and want what's next. From naming, to captions, to full campaigns — words here are a craft, not filler.
+    </div>
+  </div>
+
+  <div class="scroll-cue">enjoy the art — اكتشف الإبداع</div>
+</section>
+
+<!-- === MARQUEE === -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Brand Voice <span class="dot"></span> Campaign Scripts <span class="dot"></span> Naming <span class="dot"></span> Taglines <span class="dot"></span> Product Descriptions <span class="dot"></span> Concept Writing <span class="dot"></span></span>
+    <span>Brand Voice <span class="dot"></span> Campaign Scripts <span class="dot"></span> Naming <span class="dot"></span> Taglines <span class="dot"></span> Product Descriptions <span class="dot"></span> Concept Writing <span class="dot"></span></span>
+  </div>
+</div>
+
+<!-- === ABOUT === -->
+<section class="section" id="about">
+  <div class="section-header">
+    <div class="section-num">01 / 05</div>
+    <div class="section-title-block">
+      <div class="section-tag">— حول / About</div>
+      <h2 class="section-title">أكتب <em>اللي يبقى</em> في الذاكرة، مو اللي يمر.</h2>
+    </div>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-text">
+      <p class="lead">
+        كل سطر له وزن، وكل كلمة تأخذ مكانها بقصد.
+      </p>
+      <p>
+        اشتغلت على بريفات منتجات، سيناريوهات إعلانية، دسكريبشنات، وحملات كاملة من الفكرة لين التنفيذ. الكلمات عندي مهي مجموعة حروف — هي <em>أداة</em>، وتكون في ذروة قوتها لما تستخدم صح.
+      </p>
+      <p>
+        أؤمن إن <em>ملامسة مشاعر القارئ</em> أهم من الفكرة، والإيقاع أهم من الجملة الواحدة. عشان كذا أشتغل على النص لين <em>يُوظَّف في موقعه الصحيح</em> وتُستخرج قوته.
+      </p>
+    </div>
+
+    <div class="about-services">
+      <h3>— Services / المجالات</h3>
+      <ul class="service-list">
+        <li><span>Brand Naming</span> <span class="num">01</span></li>
+        <li><span>Campaign Scripts</span> <span class="num">02</span></li>
+        <li><span>Taglines & Slogans</span> <span class="num">03</span></li>
+        <li><span>Product Descriptions</span> <span class="num">04</span></li>
+        <li><span>Social Captions</span> <span class="num">05</span></li>
+        <li><span>Concept Writing</span> <span class="num">06</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- === SELECTED WORK === -->
+<section class="section" id="work">
+  <div class="section-header">
+    <div class="section-num">02 / 05</div>
+    <div class="section-title-block">
+      <div class="section-tag">— Selected Work / مختارات</div>
+      <h2 class="section-title">شغل <em>على الأرض</em>، مو على ورق.</h2>
+    </div>
+  </div>
+
+  <!-- WORK 01 - VINTAGE TOBACCO -->
+  <div class="work-carousel">
+    <div class="work-track">
+<div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag accent">Campaign Script</span>
+      <span class="work-brand">Brand / Ibraq</span>
+      <span class="work-brand">Winter Launch</span>
+    </div>
+    <h3>فينتج توباكو<br><em>تحفة الشتاء.</em></h3>
+      <div class="work-script"><span class="stage">Open / مشاهد خارجية — شمس شتوية، تفاصيل قديمة: جلد، معدن، خشب</span>
+الترند هالأيام؟
+كل شيء قديم رجع… ملابس، سيارات، ساعات.
+بس مو كل فينتج يحسّسك بالدفا.
+
+<span class="stage">Cut to / دخول البوكس الخشبي بإضاءة شمس طبيعية</span>
+الفينتج اللي جايكم اليوم مختلف.
+رجع مع الشتاء، بس بذوق أهدى… وأعمق.
+
+<span class="punch">فينتج توباكو — Vintage Tobacco</span>
+إبراق ما جاب عطر وبس، جاب أثر.
+طيب تحس إنه كان موجود من زمان،
+واليوم رجع بحلّة أرتب، ونَفَس أدفى.
+
+<span class="stage">Close-up / لقطات قريبة للبوكس — الملمس، الفتح البطيء</span>
+البوكس الخشبي لحاله حكاية.
+مو تغليف، قطعة فينتج مصنوعة بعناية.
+خشب له حضور، وكأنك تمسك بتحفة محفوظة من سنين.
+
+<span class="stage">Final / لقطة نهائية — شتاء هادئ</span>
+<span class="punch">فنتج توباكو… تحفة الشتاء.</span>
+  </div>
+  </div>
+
+  <!-- WORK 02 - WINTER BOX -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag">Campaign Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">Gift Season</span>
+    </div>
+    <h3>بوكس الشتاء<br><em>للي يعرف معنى الثبات.</em></h3>
+      <div class="work-script">هالشتاء ما يناسبه إلا الشي الثابت.
+نهاية سنة وبدايتها، والعروض وين تروح من كثرتها.
+وهو موسم هدايا — والهدايا فيه لازم تكون واثقة.
+ما تحتاج شرح، ولا تبرير.
+
+ولموسم الهدايا، ماتش يقدم الجديد.
+
+<span class="punch">بوكس الشتاء.</span>
+بوكس لعشّاق الثبات والفخامة.
+اختيار محسوب، 5 من أقوى عطور الموسم:
+3 عطور × 10 مل (مون، بربل، تان)
+2 عطور × 50 مل (ماثير، نوماد)
+ولأول مرة: 3 زيوت دهن × 3 مل (أفكانو، أزار، سلك كوين).
+
+بوكس يعيش معك الشتاء، من أوله لأبرده.
+هذا مو مجرد عرض — هذا موسم الهدايا من ماتش.
+الطيب الأصلي بالسعر الأصلي.
+  </div>
+  </div>
+
+  <!-- WORK 03 - 2x2 OFFER -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag accent">Campaign Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">2×2 Offer</span>
+    </div>
+    <h3>عرض ما تقدر <em>تقوله لا.</em></h3>
+      <div class="work-script">عرض ما تقدر تقوله لا، بس اسمعني… أبغاك ثواني.
+لأنه عرض <em>بدون فلسفة</em> وما يتفووووت.
+وتدري لما أقلك "قد إيش بدون فلسفة"؟
+هو حرفياً بدون فلسفة.
+
+لأنه بكل اختصار: <span class="punch">2 بـ 2.</span>
+اشترِ أي عطرين من اختيارك بـ 150 ريال،
+وفوقها اختر أي عطرين زيادة — من اختيارك.
+وبكذا تطلع بـ 4 أطياب من اختيارك.
+
+مهما كانت — رجالية، نسائية، لك، لأهلك، أو حتى هدية.
+في الأخير بتطلع عليك الأربعة بـ 150 ريال بس.
+  </div>
+  </div>
+
+  <!-- WORK 04 - MEGA OFFER -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag alt">Campaign Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">Mega Offer</span>
+    </div>
+    <h3>اللي يحب العطر <em>يفهمني.</em></h3>
+      <div class="work-script">اللي يحب العطور ما يقدر دايم يكتفي بعطر ولا اثنين.
+دايم وَدّه بأكثر من مسك:
+عطر للدوام، وعطر للجمعات، وعطر للصيف، وعطر للعيد.
+ودايم الميزانية هي اللي توقف في الطريق.
+
+بس هالمرة <em>ما في عذر.</em>
+لأن ماتش جاء بعرض:
+اختار عطرين، ولك عطرين بـ 150 ريال.
+يعني أربع عطور بسعر اثنين.
+
+وبدون أي شروط — كل الأربعة على ذوقك وباختيارك.
+
+<span class="punch">هذي العروض اللي تندم لو فاتتك.</span>
+  </div>
+  </div>
+
+  <!-- WORK 05 - MATH MUSK -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag">Concept Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">Musk Collection</span>
+    </div>
+    <h3>المعادلة البيضاء<br><em>المسك على أصوله.</em></h3>
+      <div class="work-script">فيثاغورس طلع لنا بمعادلة أطوال الأضلاع.
+ابن سينا جانا بنظرية الأعداد.
+وأرخميدس تفلسف علينا بمعادلات قوة الطفو.
+
+أخيرًا، وليس آخرًا… <em>ملك المعادلات.</em>
+لا لا — مو كارل غاوس.
+ملك المعادلات هو <span class="punch">ماااااتش.</span>
+
+لأنه وصل بالمعادلة اللي وزنت كل حاجة:
+المعادلة البيضاء.
+معادلة موزونة. معادلة مالها مثيل. معادلة غيّرت مفاهيم المسك.
+
+<span class="punch">كولكشن المسك من ماتش.</span>
+9 روائح مسك، 20ML، بـ 160 ريال.
+نعيد ونزيد… مع المسك، مافي ريسك.
+  </div>
+  </div>
+
+  <!-- WORK 06 - WIN-WIN -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag alt">Campaign Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">2×2 Offer</span>
+    </div>
+    <h3>مهما قلّبت الفكرة<br><em>تطلع ربحان.</em></h3>
+      <div class="work-script">دايمًا لما تجي أي مناسبة،
+تلاقي نفسك تدور ومحتار.
+وَدّك دايم بحاجة تجمل…
+وهالمرة ماتش جاك بالعرض اللي يجمل ويوفر عليك.
+
+وبالمختصر يقولك:
+عطرين عليك، وعطرين عليّ.
+وما يفرق رجالية ولا نسائية، شتوية ولا صيفية،
+ولا حاجة تأثر… لأنها <em>ثابتة.</em>
+
+<span class="punch">2 + 2 = 150 ريال.</span>
+
+تأخذهم لك، أو تهديهم.
+في كل الحالات أنت الربحان.
+150 ريال، 4 أطياب، وكلهم من اختيارك.
+
+<span class="punch">مهما قلّبت الفكرة… تطلع ربحان.</span>
+  </div>
+  </div>
+
+  <!-- WORK 07 - WINTER PARADISE -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag accent">Concept Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">Winter Paradise</span>
+    </div>
+    <h3>ونتر بارادايس<br><em>الشتاء بلمسة مختلفة.</em></h3>
+      <div class="work-script"><span class="stage">Setting / ثيم يوم التأسيس + أجواء شتوية مكاشيت</span>
+
+مجموعة الشتاء صار اسمها <em>ونتر بارادايس؟!</em>
+أو… مجموعة الشتاء رجعت بإضافة مختلفة، لكن بنفس الدفا؟
+
+ايييه. ماتش بمناسبة يوم التأسيس
+رجّع مجموعة الشتاء بشكل ولمسة مختلفة عن العادة.
+بإضافة العطر اللي كسر الدنيا
+وفاز بأفضل عطر للجنسين:
+<span class="punch">إنجل بارادايس.</span>
+
+والأكيد إنه ما راح يكون بسعر 1900 ريال.
+لأن من أول ما انضاف لقائمة ماتش، صار بالسعر الأصلي.
+
+والحين مع مجموعة ونتر بارادايس،
+يمديك على مزاجك تختار، ومن كثر الخيارات راح تحتار:
+بين مجموعة العطور والدهون العطرية.
+
+مجموعة للجنسين، وترضي الطرفين.
+  </div>
+  </div>
+
+  <!-- WORK 08 - SNAP VINTAGE TOBACCO -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag">Snap Script</span>
+      <span class="work-brand">Brand / Ibraq</span>
+      <span class="work-brand">Vintage Tobacco</span>
+    </div>
+    <h3>الشتاء مو فصل<br><em>الشتاء إحساس.</em></h3>
+      <div class="work-script"><span class="stage">Open / مشاهد خارجية — شمس شتوية، هواء بارد، تفاصيل معاطف، بخار النفس</span>
+
+الشتاء…
+مو بس فصل.
+الشتاء <em>إحساس.</em>
+
+وكل شتاء له طيب يعرفه،
+ويعرف كيف يحضنه بهدوء.
+
+<span class="stage">Cut to / مكان خارجي راقٍ — إضاءة شمس مائلة، طاولة خشبية</span>
+
+الهبة هالشتاء؟
+مو جديد… الهبة إنك ترجع للأصيل.
+من الملابس للتحف،
+من التفاصيل للذكريات،
+كل شي قديم رجع…
+بس <em>مو كل قديم له قيمة.</em>
+
+<span class="stage">Beat / دخول بوكس فينتج توباكو الخشبي بهدوء</span>
+
+وهنا الفرق.
+
+البوكس… مو مجرد تغليف.
+خشب مصمم بعناية، حجمه موزون، ثقله محسوب.
+تحس إن اللي بين يدينك مو صندوق —
+<span class="punch">تحس إنك شايل تحفة فنية.</span>
+
+<span class="stage">Reveal / فتح البوكس + استعراض المحتوى</span>
+
+فينتج توباكو — Vintage Tobacco.
+هو مو عطر انولد اليوم.
+هذا <em>أثر</em>… كان موجود،
+ورجع وهو واثق بنفسه.
+
+ريحة ما تنشرح… <span class="punch">تنحس.</span>
+توباكو دافئ، عنبر يثبّت، وعود يختم المشهد.
+  </div>
+  </div>
+
+  <!-- WORK 09 - MOON RAMADAN -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag accent">Concept Script</span>
+      <span class="work-brand">Brand / Ibraq</span>
+      <span class="work-brand">Moon · Ramadan Edition</span>
+    </div>
+    <h3>القمر مو بس في السماء…<br><em>القمر صار بين يديك.</em></h3>
+      <div class="work-script">رمضان مو بس أيام تمر،
+هو شعور نحب نعيشه بكل ليلة، ونعيش هدوءه.
+ومن شعور عادي… لشعور <em>بأجوائه الروحانية.</em>
+
+وما تكمل جمال هالأجواء إلا بطيب من إبراق.
+لأن إبراق بمناسبة الأجواء الرمضانية،
+نزّل مجموعة <span class="punch">مون.</span>
+
+مجموعة تعيش معك كل لحظة رمضانية،
+وتحسّسك بأطيافها العطرية —
+عطور تمشي معك طول الشهر، ليلة بليلة،
+وكل وحدة تحكي لحظة طيبة بحالها.
+
+<span class="stage">Beat / استعراض العطور بترتيبها</span>
+
+بداية مع بدر القمر — <em>الفل مون 150 مل.</em>
+وحتى وهو بنص نوره، يبقى حلو بإحساس طيبه — <em>الهاف مون 100 مل.</em>
+وأول ملامح القمر بالهدوء والسكينة، وبدايته للكمال — <em>الكريسنت مون 75 مل.</em>
+
+<span class="punch">ما هي بس عطور.</span>
+هي شعور. هي لحظة.
+هي حضورك اللي تحسّه قبل ما يلمسه حد.
+
+مجموعة تخليك تحس كأن القمر صار بين إيديك،
+ينوّر كل جمعة، كل لمّة، وكل ليلة رمضانية.
+  </div>
+  </div>
+
+  <!-- WORK 10 - LEGACY -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag alt">Product Concept</span>
+      <span class="work-brand">Brand / Ibraq</span>
+      <span class="work-brand">Legacy of Perfume</span>
+    </div>
+    <h3>إرث الطيب<br><em>البداية في كل نفحة.</em></h3>
+      <div class="work-script">من <em>دفء البذرة الأولى</em> الناعم،
+إلى نسيم الواحات الخضراء الهادئ،
+وصولًا إلى عمق الثمار الناضجة وأثرها الدافئ…
+
+كل رائحة تحكي قصة <em>نمو، توازن، وأناقة خالدة.</em>
+
+<span class="punch">إرث الطيب — Legacy of Perfume.</span>
+
+مجموعة متناغمة مستوحاة من بدايات الحياة وثراء الطبيعة:
+نوى. جريد. عَذِق.
+
+ومع لمسة فينتج توباكو الراقية،
+وبريق مجموعة الميني دايموند،
+تكتمل رحلة حسّية تحتفي بالعمق، النعومة،
+والإشراق في كل لحظة.
+
+<span class="punch">البداية في كل نفحة.</span>
+<span class="punch" style="direction: ltr; display: block; text-align: right;">Begin with Every Note.</span>
+  </div>
+  </div>
+
+<div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag accent">Campaign Script</span>
+      <span class="work-brand">Brand / Ibraq</span>
+      <span class="work-brand">Winter Launch</span>
+    </div>
+    <h3>فينتج توباكو<br><em>تحفة الشتاء.</em></h3>
+      <div class="work-script"><span class="stage">Open / مشاهد خارجية — شمس شتوية، تفاصيل قديمة: جلد، معدن، خشب</span>
+الترند هالأيام؟
+كل شيء قديم رجع… ملابس، سيارات، ساعات.
+بس مو كل فينتج يحسّسك بالدفا.
+
+<span class="stage">Cut to / دخول البوكس الخشبي بإضاءة شمس طبيعية</span>
+الفينتج اللي جايكم اليوم مختلف.
+رجع مع الشتاء، بس بذوق أهدى… وأعمق.
+
+<span class="punch">فينتج توباكو — Vintage Tobacco</span>
+إبراق ما جاب عطر وبس، جاب أثر.
+طيب تحس إنه كان موجود من زمان،
+واليوم رجع بحلّة أرتب، ونَفَس أدفى.
+
+<span class="stage">Close-up / لقطات قريبة للبوكس — الملمس، الفتح البطيء</span>
+البوكس الخشبي لحاله حكاية.
+مو تغليف، قطعة فينتج مصنوعة بعناية.
+خشب له حضور، وكأنك تمسك بتحفة محفوظة من سنين.
+
+<span class="stage">Final / لقطة نهائية — شتاء هادئ</span>
+<span class="punch">فنتج توباكو… تحفة الشتاء.</span>
+  </div>
+  </div>
+
+  <!-- WORK 02 - WINTER BOX -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag">Campaign Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">Gift Season</span>
+    </div>
+    <h3>بوكس الشتاء<br><em>للي يعرف معنى الثبات.</em></h3>
+      <div class="work-script">هالشتاء ما يناسبه إلا الشي الثابت.
+نهاية سنة وبدايتها، والعروض وين تروح من كثرتها.
+وهو موسم هدايا — والهدايا فيه لازم تكون واثقة.
+ما تحتاج شرح، ولا تبرير.
+
+ولموسم الهدايا، ماتش يقدم الجديد.
+
+<span class="punch">بوكس الشتاء.</span>
+بوكس لعشّاق الثبات والفخامة.
+اختيار محسوب، 5 من أقوى عطور الموسم:
+3 عطور × 10 مل (مون، بربل، تان)
+2 عطور × 50 مل (ماثير، نوماد)
+ولأول مرة: 3 زيوت دهن × 3 مل (أفكانو، أزار، سلك كوين).
+
+بوكس يعيش معك الشتاء، من أوله لأبرده.
+هذا مو مجرد عرض — هذا موسم الهدايا من ماتش.
+الطيب الأصلي بالسعر الأصلي.
+  </div>
+  </div>
+
+  <!-- WORK 03 - 2x2 OFFER -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag accent">Campaign Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">2×2 Offer</span>
+    </div>
+    <h3>عرض ما تقدر <em>تقوله لا.</em></h3>
+      <div class="work-script">عرض ما تقدر تقوله لا، بس اسمعني… أبغاك ثواني.
+لأنه عرض <em>بدون فلسفة</em> وما يتفووووت.
+وتدري لما أقلك "قد إيش بدون فلسفة"؟
+هو حرفياً بدون فلسفة.
+
+لأنه بكل اختصار: <span class="punch">2 بـ 2.</span>
+اشترِ أي عطرين من اختيارك بـ 150 ريال،
+وفوقها اختر أي عطرين زيادة — من اختيارك.
+وبكذا تطلع بـ 4 أطياب من اختيارك.
+
+مهما كانت — رجالية، نسائية، لك، لأهلك، أو حتى هدية.
+في الأخير بتطلع عليك الأربعة بـ 150 ريال بس.
+  </div>
+  </div>
+
+  <!-- WORK 04 - MEGA OFFER -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag alt">Campaign Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">Mega Offer</span>
+    </div>
+    <h3>اللي يحب العطر <em>يفهمني.</em></h3>
+      <div class="work-script">اللي يحب العطور ما يقدر دايم يكتفي بعطر ولا اثنين.
+دايم وَدّه بأكثر من مسك:
+عطر للدوام، وعطر للجمعات، وعطر للصيف، وعطر للعيد.
+ودايم الميزانية هي اللي توقف في الطريق.
+
+بس هالمرة <em>ما في عذر.</em>
+لأن ماتش جاء بعرض:
+اختار عطرين، ولك عطرين بـ 150 ريال.
+يعني أربع عطور بسعر اثنين.
+
+وبدون أي شروط — كل الأربعة على ذوقك وباختيارك.
+
+<span class="punch">هذي العروض اللي تندم لو فاتتك.</span>
+  </div>
+  </div>
+
+  <!-- WORK 05 - MATH MUSK -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag">Concept Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">Musk Collection</span>
+    </div>
+    <h3>المعادلة البيضاء<br><em>المسك على أصوله.</em></h3>
+      <div class="work-script">فيثاغورس طلع لنا بمعادلة أطوال الأضلاع.
+ابن سينا جانا بنظرية الأعداد.
+وأرخميدس تفلسف علينا بمعادلات قوة الطفو.
+
+أخيرًا، وليس آخرًا… <em>ملك المعادلات.</em>
+لا لا — مو كارل غاوس.
+ملك المعادلات هو <span class="punch">ماااااتش.</span>
+
+لأنه وصل بالمعادلة اللي وزنت كل حاجة:
+المعادلة البيضاء.
+معادلة موزونة. معادلة مالها مثيل. معادلة غيّرت مفاهيم المسك.
+
+<span class="punch">كولكشن المسك من ماتش.</span>
+9 روائح مسك، 20ML، بـ 160 ريال.
+نعيد ونزيد… مع المسك، مافي ريسك.
+  </div>
+  </div>
+
+  <!-- WORK 06 - WIN-WIN -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag alt">Campaign Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">2×2 Offer</span>
+    </div>
+    <h3>مهما قلّبت الفكرة<br><em>تطلع ربحان.</em></h3>
+      <div class="work-script">دايمًا لما تجي أي مناسبة،
+تلاقي نفسك تدور ومحتار.
+وَدّك دايم بحاجة تجمل…
+وهالمرة ماتش جاك بالعرض اللي يجمل ويوفر عليك.
+
+وبالمختصر يقولك:
+عطرين عليك، وعطرين عليّ.
+وما يفرق رجالية ولا نسائية، شتوية ولا صيفية،
+ولا حاجة تأثر… لأنها <em>ثابتة.</em>
+
+<span class="punch">2 + 2 = 150 ريال.</span>
+
+تأخذهم لك، أو تهديهم.
+في كل الحالات أنت الربحان.
+150 ريال، 4 أطياب، وكلهم من اختيارك.
+
+<span class="punch">مهما قلّبت الفكرة… تطلع ربحان.</span>
+  </div>
+  </div>
+
+  <!-- WORK 07 - WINTER PARADISE -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag accent">Concept Script</span>
+      <span class="work-brand">Brand / Match</span>
+      <span class="work-brand">Winter Paradise</span>
+    </div>
+    <h3>ونتر بارادايس<br><em>الشتاء بلمسة مختلفة.</em></h3>
+      <div class="work-script"><span class="stage">Setting / ثيم يوم التأسيس + أجواء شتوية مكاشيت</span>
+
+مجموعة الشتاء صار اسمها <em>ونتر بارادايس؟!</em>
+أو… مجموعة الشتاء رجعت بإضافة مختلفة، لكن بنفس الدفا؟
+
+ايييه. ماتش بمناسبة يوم التأسيس
+رجّع مجموعة الشتاء بشكل ولمسة مختلفة عن العادة.
+بإضافة العطر اللي كسر الدنيا
+وفاز بأفضل عطر للجنسين:
+<span class="punch">إنجل بارادايس.</span>
+
+والأكيد إنه ما راح يكون بسعر 1900 ريال.
+لأن من أول ما انضاف لقائمة ماتش، صار بالسعر الأصلي.
+
+والحين مع مجموعة ونتر بارادايس،
+يمديك على مزاجك تختار، ومن كثر الخيارات راح تحتار:
+بين مجموعة العطور والدهون العطرية.
+
+مجموعة للجنسين، وترضي الطرفين.
+  </div>
+  </div>
+
+  <!-- WORK 08 - SNAP VINTAGE TOBACCO -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag">Snap Script</span>
+      <span class="work-brand">Brand / Ibraq</span>
+      <span class="work-brand">Vintage Tobacco</span>
+    </div>
+    <h3>الشتاء مو فصل<br><em>الشتاء إحساس.</em></h3>
+      <div class="work-script"><span class="stage">Open / مشاهد خارجية — شمس شتوية، هواء بارد، تفاصيل معاطف، بخار النفس</span>
+
+الشتاء…
+مو بس فصل.
+الشتاء <em>إحساس.</em>
+
+وكل شتاء له طيب يعرفه،
+ويعرف كيف يحضنه بهدوء.
+
+<span class="stage">Cut to / مكان خارجي راقٍ — إضاءة شمس مائلة، طاولة خشبية</span>
+
+الهبة هالشتاء؟
+مو جديد… الهبة إنك ترجع للأصيل.
+من الملابس للتحف،
+من التفاصيل للذكريات،
+كل شي قديم رجع…
+بس <em>مو كل قديم له قيمة.</em>
+
+<span class="stage">Beat / دخول بوكس فينتج توباكو الخشبي بهدوء</span>
+
+وهنا الفرق.
+
+البوكس… مو مجرد تغليف.
+خشب مصمم بعناية، حجمه موزون، ثقله محسوب.
+تحس إن اللي بين يدينك مو صندوق —
+<span class="punch">تحس إنك شايل تحفة فنية.</span>
+
+<span class="stage">Reveal / فتح البوكس + استعراض المحتوى</span>
+
+فينتج توباكو — Vintage Tobacco.
+هو مو عطر انولد اليوم.
+هذا <em>أثر</em>… كان موجود،
+ورجع وهو واثق بنفسه.
+
+ريحة ما تنشرح… <span class="punch">تنحس.</span>
+توباكو دافئ، عنبر يثبّت، وعود يختم المشهد.
+  </div>
+  </div>
+
+  <!-- WORK 09 - MOON RAMADAN -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag accent">Concept Script</span>
+      <span class="work-brand">Brand / Ibraq</span>
+      <span class="work-brand">Moon · Ramadan Edition</span>
+    </div>
+    <h3>القمر مو بس في السماء…<br><em>القمر صار بين يديك.</em></h3>
+      <div class="work-script">رمضان مو بس أيام تمر،
+هو شعور نحب نعيشه بكل ليلة، ونعيش هدوءه.
+ومن شعور عادي… لشعور <em>بأجوائه الروحانية.</em>
+
+وما تكمل جمال هالأجواء إلا بطيب من إبراق.
+لأن إبراق بمناسبة الأجواء الرمضانية،
+نزّل مجموعة <span class="punch">مون.</span>
+
+مجموعة تعيش معك كل لحظة رمضانية،
+وتحسّسك بأطيافها العطرية —
+عطور تمشي معك طول الشهر، ليلة بليلة،
+وكل وحدة تحكي لحظة طيبة بحالها.
+
+<span class="stage">Beat / استعراض العطور بترتيبها</span>
+
+بداية مع بدر القمر — <em>الفل مون 150 مل.</em>
+وحتى وهو بنص نوره، يبقى حلو بإحساس طيبه — <em>الهاف مون 100 مل.</em>
+وأول ملامح القمر بالهدوء والسكينة، وبدايته للكمال — <em>الكريسنت مون 75 مل.</em>
+
+<span class="punch">ما هي بس عطور.</span>
+هي شعور. هي لحظة.
+هي حضورك اللي تحسّه قبل ما يلمسه حد.
+
+مجموعة تخليك تحس كأن القمر صار بين إيديك،
+ينوّر كل جمعة، كل لمّة، وكل ليلة رمضانية.
+  </div>
+  </div>
+
+  <!-- WORK 10 - LEGACY -->
+  <div class="work-card">
+    <div class="work-card-header">
+      <span class="work-tag alt">Product Concept</span>
+      <span class="work-brand">Brand / Ibraq</span>
+      <span class="work-brand">Legacy of Perfume</span>
+    </div>
+    <h3>إرث الطيب<br><em>البداية في كل نفحة.</em></h3>
+      <div class="work-script">من <em>دفء البذرة الأولى</em> الناعم،
+إلى نسيم الواحات الخضراء الهادئ،
+وصولًا إلى عمق الثمار الناضجة وأثرها الدافئ…
+
+كل رائحة تحكي قصة <em>نمو، توازن، وأناقة خالدة.</em>
+
+<span class="punch">إرث الطيب — Legacy of Perfume.</span>
+
+مجموعة متناغمة مستوحاة من بدايات الحياة وثراء الطبيعة:
+نوى. جريد. عَذِق.
+
+ومع لمسة فينتج توباكو الراقية،
+وبريق مجموعة الميني دايموند،
+تكتمل رحلة حسّية تحتفي بالعمق، النعومة،
+والإشراق في كل لحظة.
+
+<span class="punch">البداية في كل نفحة.</span>
+<span class="punch" style="direction: ltr; display: block; text-align: right;">Begin with Every Note.</span>
+  </div>
+  </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- === DESCRIPTIONS === -->
+<section class="section" id="descriptions">
+  <div class="section-header">
+    <div class="section-num">03 / 05</div>
+    <div class="section-title-block">
+      <div class="section-tag">— Product Descriptions / دسكريبشنات</div>
+      <h2 class="section-title">الكلمة اللي <em>تبيع</em> قبل ما تشرح.</h2>
+    </div>
+  </div>
+
+  <p class="intro-paragraph">
+    دسكريبشنات منتجات اشتغلت عليها بالعربي والإنجليزي — كل وحدة موزونة بين البيع، الإحساس، والتفاصيل اللي تخلي العميل يطلب من غير ما يفكر مرتين.
+  </p>
+
+  <div class="desc-grid">
+
+    <div class="desc-card">
+      <div class="desc-name">— Diamond Spectrum</div>
+      <div class="desc-tagline">رحلة <em>ألماسية</em> في كل قطرة.</div>
+      <div class="desc-tagline-en">A Diamond Journey in Every Drop</div>
+      <div class="desc-body">
+        <strong>مجموعة طيف الألماس — رحلة عطرية متكاملة</strong> تجمع بين العطور الرئيسية الفاخرة ومجموعات الميني الأنيقة. من عمق إميرالد سول وأناقة جراي بيرل، إلى تنوع ميني دايموند وانتعاش سمر بريز، تعكس المجموعة مختلف الأذواق والمشاعر والمواسم.
+      </div>
+      <span class="desc-meta">Ibraq · AR / EN</span>
+    </div>
+
+    <div class="desc-card">
+      <div class="desc-name">— Diamond Magic</div>
+      <div class="desc-tagline">حيث تلتقي <em>الأناقة</em> بالرغبة.</div>
+      <div class="desc-tagline-en">Where Elegance Meets Desire</div>
+      <div class="desc-body">
+        <strong>سحر الدايموند — مجموعة عطرية آسرة</strong> تجمع بين الأناقة الحسية والانتعاش المشرق. تجربة متناغمة تتدرّج من النعومة الزهرية إلى نسمات البحر المنعشة، بإحساس فخم يدوم.
+      </div>
+      <span class="desc-meta">Ibraq · AR / EN</span>
+    </div>
+
+    <div class="desc-card">
+      <div class="desc-name">— Sea Beam</div>
+      <div class="desc-tagline">استلهم <em>دفء</em> الصيف.</div>
+      <div class="desc-tagline-en">Capture the Warmth of Summer</div>
+      <div class="desc-body">
+        <strong>مجموعة دافئة بروائحها العطرية، تشرق بنسيمها الهادئ.</strong> استمتع بتجربة تجمع بين الروائح الزكية وأجواء السكون. كل رائحة تشرق بنسمات لطيفة، تأخذك في رحلة حسية تنعش الحواس وتضيف لمسة من السحر على كل لحظة.
+      </div>
+      <span class="desc-meta">Ibraq · AR / EN</span>
+    </div>
+
+    <div class="desc-card">
+      <div class="desc-name">— Leather Essence</div>
+      <div class="desc-tagline">احتضن <em>رفاهية</em> الجلد.</div>
+      <div class="desc-tagline-en">Embrace the Luxury of Leather</div>
+      <div class="desc-body">
+        <strong>مجموعة جريئة بروائح غنية تثير أناقة خالدة.</strong> اكتشف سحر الروائح الراقية اللي تجسّد القوة والرقي. كل رائحة تنفتح بلمسة فخمة، تمنحك دفئًا وثقة، وتصنع رحلة حسية تأسر وتلهم.
+      </div>
+      <span class="desc-meta">Ibraq · AR / EN</span>
+    </div>
+
+    <div class="desc-card">
+      <div class="desc-name">— Opulent Spectrum</div>
+      <div class="desc-tagline">صُمّمت لتترك <em>أثرًا دائمًا.</em></div>
+      <div class="desc-tagline-en">Crafted for Lasting Impact</div>
+      <div class="desc-body">
+        <strong>مجموعة راقية تجسّد العمق، القوة، والأناقة.</strong> أوبولنت سبكترم تجمع بين عطور الدايموند الجريئة ودفء التوباكو، في باقة موزونة تعكس الثقة، الفخامة، والجاذبية اللي ما تنتهي.
+      </div>
+      <span class="desc-meta">Ibraq · AR / EN</span>
+    </div>
+
+    <div class="desc-card">
+      <div class="desc-name">— Moon Collection</div>
+      <div class="desc-tagline">من الهلال إلى البدر… حكاية <em>نور تُروى</em> بالعطر.</div>
+      <div class="desc-tagline-en">A Story of Light, Told in Scent</div>
+      <div class="desc-body">
+        <strong>رمضان مو بس أيام تمضي — هو مشاعر تكبر ليلة بعد ليلة.</strong> ولأن كل مرحلة لها جمالها، جانا إبراق بمجموعة مون اللي تعيش معكم تفاصيل الشهر من أوله لآخره. تناغم عطري يبدأ هادئ، يتوازن بدفء، ويكتمل بإشراقة تبقى في الذاكرة.
+      </div>
+      <span class="desc-meta">Ibraq · Ramadan Edition</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- === SLOGANS === -->
+<section class="section" id="slogans">
+  <div class="section-header">
+    <div class="section-num">04 / 05</div>
+    <div class="section-title-block">
+      <div class="section-tag">— Taglines / شعارات</div>
+      <h2 class="section-title">سطر <em>واحد</em> يكفي.</h2>
+    </div>
+  </div>
+
+  <p class="intro-paragraph">
+    شعارات اشتغلت عليها لبراندات في قطاع العطور والجمال. مختارة من بين عشرات النسخ — هذي اللي طلعت بوزنها الصح.
+  </p>
+
+  <div class="slogans-grid">
+    <div class="slogan-card">
+      <div class="slogan-num">— 01</div>
+      <div class="slogan-text">طيبه قمر… حتى لو <em>اختلف</em> طيفه.</div>
+      <div class="slogan-meta">Ibraq · Ramadan Campaign</div>
+    </div>
+
+    <div class="slogan-card">
+      <div class="slogan-num">— 02</div>
+      <div class="slogan-text">كل طيف منه… <em>قصة طيب.</em></div>
+      <div class="slogan-meta">Ibraq · Ramadan Campaign</div>
+    </div>
+
+    <div class="slogan-card">
+      <div class="slogan-num">— 03</div>
+      <div class="slogan-text">في رمضان… ماتش خلى النجوم <em>بين يدينك.</em></div>
+      <div class="slogan-meta">Match · Ramadan Campaign</div>
+    </div>
+
+    <div class="slogan-card">
+      <div class="slogan-num">— 04</div>
+      <div class="slogan-text">جمعتك الرمضانية… تستاهل تنوّرها <em>بنجوم ماتش العطرية.</em></div>
+      <div class="slogan-meta">Match · Ramadan Campaign</div>
+    </div>
+
+    <div class="slogan-card">
+      <div class="slogan-num">— 05</div>
+      <div class="slogan-text">الفخامة <em>مو ضجة.</em><br>الفخامة فينتج.</div>
+      <div class="slogan-meta">Ibraq · Vintage Tobacco</div>
+    </div>
+
+    <div class="slogan-card">
+      <div class="slogan-num">— 06</div>
+      <div class="slogan-text">دفء يشبه الذكريات،<br>وأثرٌ <em>ما يُنسى.</em></div>
+      <div class="slogan-meta">Ibraq · Vintage Tobacco</div>
+    </div>
+
+    <div class="slogan-card">
+      <div class="slogan-num">— 07</div>
+      <div class="slogan-text">مع المسك… <em>مافي ريسك.</em></div>
+      <div class="slogan-meta">Match · Musk Collection</div>
+    </div>
+
+    <div class="slogan-card">
+      <div class="slogan-num">— 08</div>
+      <div class="slogan-text">تبغى تلعب عالمضمون؟<br>خلّي المسك في <em>المعادلة</em> يكون.</div>
+      <div class="slogan-meta">Match · Musk Collection</div>
+    </div>
+  </div>
+</section>
+
+<!-- === CONCEPT WRITING === -->
+<section class="section" id="concept">
+  <div class="section-header">
+    <div class="section-num">05 / 05</div>
+    <div class="section-title-block">
+      <div class="section-tag">— Free Writing / كتابة حرة</div>
+      <h2 class="section-title">حين تتسع الكلمة <em>لما لا يُقال.</em></h2>
+    </div>
+  </div>
+
+  <p class="intro-paragraph">
+    وأوقات أكتب كتابة حرّة، بشغف المشاعر — حين يكون الإحساس أقوى من الفكرة، والكلمة هي الأداة الوحيدة لاحتوائه.
+  </p>
+
+  <article class="concept-piece">
+    <div class="concept-quote-mark">"</div>
+    <h3 class="concept-title">أين يذهب من ضاع منه ما ظنّ أنه له؟</h3>
+
+    <div class="concept-body">
+      <p>
+        تتوه به الأفكار، تُثقل كاهله الشكوك. يطرح نفس السؤال في كل مرة يراوده الشك — <em>لماذا؟</em>
+        ويُفعَّل سوط جلد الذات والنفس اللوّامة: <em>لو فعلت</em>… <em>لو قلت</em>… <em>لو أعطيت</em>… <em>لو علمت</em>… ولو لا نهاية لها.
+      </p>
+
+      <p>
+        وينسى الإنسان — وكيف لا ينسى، واسمه جزء من النسيان — أن ما خُلق له سوف يأتيه أينما كان، وأن ما رحل عنه ليس له، وأن فيه له من الخير.
+      </p>
+
+      <p>
+        ولكن في نهاية المطاف… <em>إنسان.</em>
+        حقيقةً، لا أَلوم الإنسان. ففيضان المشاعر عاملٌ قوي في الضياع وتوهان اليقين بالقضاء والقدر. وكأن هناك إعصارًا ورياحًا تضرب الأجواء، ولا تستطيع السيطرة عليها.
+      </p>
+
+      <p>
+        وهنا يكمن جوهر الموضوع: <em>لا بأس بالبكاء</em>، بالندم، بالحسرة، بالكره، بالتوهان، بالتداخل، بالتضارب، بالضياع. مشاعر — وهي جزء قوي من الإنسان.
+      </p>
+
+      <p>
+        التهرّب منها لا ينتج عنه إلا ضرر أكثر من منفعة. ووجهة نظري المتواضعة: <em>لا تتصادم أبدًا مع مشاعرك ولا تواجهها</em>، بل استسلم. دعها تعبر كالرياح، عش ألمها كما هي، واقتنص العِظة والعبرة منها لكي لا تقع فيما وقعت فيه من قبل.
+      </p>
+
+      <p>
+        وبعد إخراج جمييييع مشاعرك، الآن واجهها — بعد أن هدأت المعركة وضعفت مشاعرك. من هذه اللحظة تبدأ معركتك في التخطّي. تخطّي ما فات ومضى.
+      </p>
+
+      <p>
+        والأهم: <em>عدم الندم والحسرة</em> على أي مشاعر صادقة شاركتها، أو أفعال طيبة عملت بها، أو أي شيء قدّمته بحسن نية. والأهم من الأهم: ألا يتغيّر جوهرك الطيّب في صدق مشاعرك في المستقبل.
+      </p>
+
+      <p>
+        فمرورك بتجربة سيئة لا يعني أن الشخص سيء، أو أن بك خطبًا ما. لربما لم يناسبه ما شاركته له، فاختار الرحيل. وفي هذه النقطة، لا يمكن أن تحدد من يجب أن يبقى ومن يجدر به الرحيل. فكل إنسان حر في اختياره للبقاء أو الرحيل.
+      </p>
+
+      <p>
+        النقطة الأهم: أن تعرف <em>مع من</em> تشارك هذه المشاعر، و<em>لمن</em> تشاركها. فليس كل من نلتقي به يستحق مشاعرنا الصادقة، ووقتنا الثمين.
+      </p>
+    </div>
+  </article>
+</section>
+
+<!-- === CONTACT === -->
+<section class="contact" id="contact">
+  <div class="contact-tag">خلّنا <em>نشتغل.</em></div>
+  <h2>عندك <em>براند؟</em><br>عندي <em>الكلمات.</em></h2>
+  <div class="contact-channels">
+    <a href="mailto:Azoozbogami88@gmail.com" class="channel">Email</a>
+    <a href="https://www.instagram.com/k_nx_/" target="_blank" rel="noopener" class="channel">Instagram</a>
+    <a href="https://www.linkedin.com/in/abdalazizalbogami/" target="_blank" rel="noopener" class="channel">LinkedIn</a>
+    <a href="https://wa.me/966569177540" target="_blank" rel="noopener" class="channel">WhatsApp</a>
+  </div>
+</section>
+
+
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.work-carousel, .slogan-card, .desc-card, .concept-piece, .about-grid > *, .section-header').forEach(el => {
+  el.classList.add('reveal');
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
